@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hack Computer Lab — ETCNTC301 Capstone · Jatin Rajour</title>
+<title>Hack Computer Lab — ETCNTC301 Capstone · Shivangi</title>
 <meta name="description" content="NAND to Tetris capstone: HDL computer, Python assembler and the Hack Box program running on a live software CPU.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233F4B27'/%3E%3Crect x='8' y='8' width='16' height='16' rx='3' fill='none' stroke='%23F6F2E1' stroke-width='2'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23F6F2E1'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
@@ -56,8 +56,8 @@
     </nav>
     <div class="topbar-actions">
       <div class="roll-chip">
-        <span>ROLL <b id="rollChipNum">2501630022</b></span>
-        <span class="roll-k">Parameter K = <b id="rollChipK">22</b></span>
+        <span>ROLL <b id="rollChipNum">2501630013</b></span>
+        <span class="roll-k">Parameter K = <b id="rollChipK">13</b></span>
       </div>
       <a class="btn btn-cream btn-sm" href="#part-c" id="navEmulator"><svg class="icon"><use href="#i-play"/></svg>Box Emulator</a>
     </div>
@@ -113,7 +113,7 @@
           <p>Evaluates parameter K from the last two digits of the student university roll number.</p>
         </div>
         <div class="roll-input">
-          <input id="rollInput" value="2501630022" inputmode="numeric" autocomplete="off" spellcheck="false" aria-label="University roll number">
+          <input id="rollInput" value="2501630013" inputmode="numeric" autocomplete="off" spellcheck="false" aria-label="University roll number">
           <button class="icon-btn" id="rollReset" type="button" title="Reset to submitted roll number"><svg class="icon"><use href="#i-refresh"/></svg></button>
         </div>
       </div>
@@ -121,19 +121,19 @@
       <div class="k-calc">
         <div>
           <span class="eyebrow">CALCULATED PARAMETER K</span>
-          <div class="k-value">K = <b id="kValue">22</b><small id="kDerived">(derived from Roll ending in 22)</small></div>
+          <div class="k-value">K = <b id="kValue">13</b><small id="kDerived">(derived from Roll ending in 13)</small></div>
         </div>
         <div class="k-mods">
           <span class="k-mod"><small>K MOD 3</small><b id="kMod3">1</b></span>
-          <span class="k-mod"><small>K MOD 4</small><b id="kMod4">2</b></span>
+          <span class="k-mod"><small>K MOD 4</small><b id="kMod4">1</b></span>
         </div>
       </div>
 
       <div class="k-stats">
-        <div class="stat"><span class="eyebrow">BOX START ROW</span><b id="kStartRow">Row 22</b></div>
+        <div class="stat"><span class="eyebrow">BOX START ROW</span><b id="kStartRow">Row 13</b></div>
         <div class="stat"><span class="eyebrow">BOX DIMENSIONS</span><b id="kDims">64px × 20h</b></div>
         <div class="stat"><span class="eyebrow">WORDS / ROW</span><b id="kWords">4 words (64 bits)</b></div>
-        <div class="stat"><span class="eyebrow">SCREEN ADDR MAP</span><b id="kAddr">17088 .. 17699</b></div>
+        <div class="stat"><span class="eyebrow">SCREEN ADDR MAP</span><b id="kAddr">16800 .. 17411</b></div>
       </div>
 
       <div class="k-req">
@@ -166,7 +166,7 @@
         <div class="stage"><span class="eyebrow">STAGE 2</span><b>Two-Pass Assembler</b><code>Symbol table &amp; K mod 3 check</code></div>
         <div class="stage"><span class="eyebrow">STAGE 3</span><b>Box.hack</b><code>16-bit binary machine code</code></div>
         <div class="stage"><span class="eyebrow">STAGE 4</span><b>Hack CPU (HDL)</b><code>ALU, A/D, PC &amp; Memory decoder</code></div>
-        <div class="stage"><span class="eyebrow">STAGE 5</span><b>Screen Memory</b><code id="pipeScreen">RAM[17088..17699] pixels</code></div>
+        <div class="stage"><span class="eyebrow">STAGE 5</span><b>Screen Memory</b><code id="pipeScreen">RAM[16800..17411] pixels</code></div>
       </div>
     </div>
   </div>
@@ -343,7 +343,7 @@
           <canvas id="emuCanvas" width="512" height="256" aria-label="Hack screen"></canvas>
           <div class="screen-axis">
             <span>Row 0 (Col 0..511)</span>
-            <span id="axisBox">Box Location: Row 22 to 41 · Cols 0 to 63</span>
+            <span id="axisBox">Box Location: Row 13 to 32 · Cols 0 to 63</span>
             <span>Row 255</span>
           </div>
         </div>
@@ -360,7 +360,7 @@
         </div>
         <div class="emu-note">
           <b>How the Physical Keyboard Polling Works:</b>
-          <p>Press and hold any key on your physical keyboard. The browser captures the keystroke, updates the emulator’s keyboard register at address 24576, and the running Box.hack machine loop writes −1 into screen rows <span id="noteRows">22 to 41</span>. Releasing the key writes 0 and erases the box.</p>
+          <p>Press and hold any key on your physical keyboard. The browser captures the keystroke, updates the emulator’s keyboard register at address 24576, and the running Box.hack machine loop writes −1 into screen rows <span id="noteRows">13 to 32</span>. Releasing the key writes 0 and erases the box.</p>
         </div>
       </div>
 
@@ -412,7 +412,7 @@
       <div class="checklist-head">
         <div>
           <h3>K.R. Mangalam University Evaluation Checklist</h3>
-          <p>Course: ETCNTC301 · School of Engineering &amp; Technology · Student Roll: <span id="checkRoll">2501630022</span></p>
+          <p>Course: ETCNTC301 · School of Engineering &amp; Technology · Student Roll: <span id="checkRoll">2501630013</span></p>
         </div>
         <span class="pill-soft">10.0 / 10.0 Marks Scope</span>
       </div>
@@ -453,20 +453,20 @@
     </div>
 
     <div class="foot-col">
-      <span class="eyebrow">HARDWARE PARAMETERS (K=<span id="footK">22</span>)</span>
+      <span class="eyebrow">HARDWARE PARAMETERS (K=<span id="footK">13</span>)</span>
       <dl class="foot-dl">
-        <div><dt>Box Starting Row:</dt><dd id="footStartRow">Row 22</dd></div>
+        <div><dt>Box Starting Row:</dt><dd id="footStartRow">Row 13</dd></div>
         <div><dt>Box Dimensions:</dt><dd id="footDims">64 × 20 rows</dd></div>
-        <div><dt>Screen Start Addr:</dt><dd id="footStartAddr">17088 (Word 0)</dd></div>
-        <div><dt>Screen End Addr:</dt><dd id="footEndAddr">17699 (Word 3)</dd></div>
+        <div><dt>Screen Start Addr:</dt><dd id="footStartAddr">16800 (Word 0)</dd></div>
+        <div><dt>Screen End Addr:</dt><dd id="footEndAddr">17411 (Word 3)</dd></div>
       </dl>
     </div>
 
     <div class="foot-record">
       <span class="eyebrow">UNIVERSITY RECORD</span>
       <div class="record-card">
-        <p><small>Student:</small> <b id="footStudent">Jatin Rajour</b></p>
-        <p><small>Roll:</small> <b id="footRoll">2501630022</b></p>
+        <p><small>Student:</small> <b id="footStudent">Shivangi</b></p>
+        <p><small>Roll:</small> <b id="footRoll">2501630013</b></p>
         <p><small>School:</small> School of Engineering &amp; Technology</p>
         <p><small>University:</small> K.R. Mangalam University</p>
         <p><small>Evaluation:</small> 10 Marks Individual Capstone</p>
