@@ -1,6 +1,7 @@
 # Hack Computer Lab — Nand to Tetris Capstone
 
-Interactive capstone site for **ETCNTC301 · Make the Computer Draw a Box** (K.R. Mangalam University).
+Interactive capstone site for **ETCNTC301 · Make the Computer Draw a Box** (K.R. Mangalam University).  
+**Student:** Shivangi · **Roll:** 2501630013
 
 Everything runs in the browser — real HDL sources, a live two-pass assembler, and a 16-bit Hack CPU emulator that paints the Screen memory. No build step, no dependencies.
 
@@ -28,11 +29,11 @@ python3 -m http.server 3000
 
 ## Roll → parameters
 
-Roll **2501630022** → **K = 22**
+Roll **2501630013** → **K = 13**
 
-- Box starts at row 22, 4 words (64 px) wide, 20 rows tall
-- Start address `16384 + 32×22 = 17088`, last word `17699`
-- `K mod 3 = 1`, `K mod 4 = 2`
+- Box starts at row 13, 4 words (64 px) wide, 20 rows tall
+- Start address `16384 + 32×13 = 16800`, last word `17411`
+- `K mod 3 = 1`, `K mod 4 = 1`
 
 Change the roll input on the page and every number (header, addresses, editor comments, emulator monitor) re-derives automatically.
 
@@ -51,3 +52,5 @@ assets/downloads/   HDL chips, assembler.py, Box.asm/.hack, project zip
 ## Credits
 
 Course: ETCNTC301 — Nand to Tetris I · School of Engineering & Technology, K.R. Mangalam University.
+
+# N2t-capstone
